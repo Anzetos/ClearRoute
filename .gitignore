@@ -1,0 +1,17 @@
+# Build outputs
+native/build/
+*.o
+*.obj
+*.exe
+*.pdb
+
+# Local runtime state, subscriptions & secrets (never commit)
+data/
+bin/
+releases/
+
+# Logs & temporary files
+.tmp/
+*.log
+.DS_Store
+Thumbs.db
